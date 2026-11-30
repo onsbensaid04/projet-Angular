@@ -1,0 +1,51 @@
+
+<div class="container mt-5">
+
+  @if (conference) {
+    <div class="card shadow-lg mx-auto" style="max-width: 700px;">
+
+      <img
+        [src]="conference.picture"
+        class="card-img-top"
+        alt="Conference image"
+        style="height: 300px; object-fit: cover;"
+      >
+
+      <div class="card-body">
+
+        <h2 class="card-title text-primary">
+          {{ conference.title }}
+        </h2>
+
+        <p class="card-text">
+          {{ conference.description }}
+        </p>
+
+        <hr>
+
+        <p>
+          <strong>Date :</strong>
+          {{ conference.date | date:'dd/MM/yyyy' }}
+        </p>
+
+        <p>
+          <strong>Nombre maximum de réservations :</strong>
+          {{ conference.nbrMax }}
+        </p>
+
+        <p>
+          <strong>Nombre de réservations :</strong>
+          {{ conference.nbrReservation }}
+        </p>
+
+
+
+      </div>
+    </div>
+  } @else {
+    <div class="alert alert-danger text-center">
+      Conférence introuvable !
+    </div>
+  }
+
+</div>
