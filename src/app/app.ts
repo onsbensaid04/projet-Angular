@@ -6,7 +6,7 @@ import { Home } from './pages/home/home';
 import {ListConf} from './pages/list-conf/list-conf';
 
 @Component({
-  imports: [Header, Header, Home, ListConf, Footer],  selector: 'app-root',
+  imports: [Header, Header, Home, ListConf, Footer, RouterOutlet],  selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
